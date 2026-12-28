@@ -1,0 +1,29 @@
+﻿category_fa,category_en,name_fa,name_en,desc_fa,desc_en,price,available
+قهوه‌های اسپرسو,Espresso bar,اسپرسو,Espresso,یک شات قهوه تازه‌ آسیاب‌شده,A single shot of freshly ground coffee,85000,TRUE
+قهوه‌های اسپرسو,Espresso bar,اسپرسو دبل,Double espresso,دو شات اسپرسو با کرمای غلیظ,Two rich shots with a silky crema,115000,TRUE
+قهوه‌های اسپرسو,Espresso bar,آمریکانو,Americano,اسپرسو و آب داغ؛ ساده و خوش‌عطر,"Espresso and hot water, clean and aromatic",115000,TRUE
+قهوه‌های اسپرسو,Espresso bar,اسپرسو ماکیاتو,Espresso macchiato,اسپرسو با کمی فوم شیر,Espresso finished with a touch of milk foam,125000,TRUE
+قهوه‌های شیری,Coffee & milk,کاپوچینو,Cappuccino,"اسپرسو، شیر بخار داده و فوم مخملی","Espresso, steamed milk and velvety foam",155000,TRUE
+قهوه‌های شیری,Coffee & milk,کافه لاته,Café latte,اسپرسوی ملایم با شیر گرم,A mellow espresso with warm milk,165000,TRUE
+قهوه‌های شیری,Coffee & milk,فلت‌وایت,Flat white,دابل اسپرسو با میکروفوم لطیف,Double espresso with fine microfoam,170000,TRUE
+قهوه‌های شیری,Coffee & milk,موکا,Mocha,"اسپرسو، شکلات تلخ و شیر","Espresso, dark chocolate and milk",185000,TRUE
+قهوه‌های دمی,Slow coffee,وی۶۰,V60 pour-over,دم‌آوری دستی؛ انتخاب دانه در کافه,Hand-poured; ask us about today’s beans,185000,TRUE
+قهوه‌های دمی,Slow coffee,فرنچ‌پرس,French press,فنجانی پرعطر با بافتی گرد و نرم,"A full-bodied, aromatic cup",175000,TRUE
+قهوه‌های دمی,Slow coffee,کولدبرو,Cold brew,"قهوه سرددم ۱۸ ساعته، نرم و کم‌تلخ","An 18-hour steep, smooth and mellow",190000,TRUE
+قهوه‌های دمی,Slow coffee,ایروپرس,AeroPress,قهوه دمی با عصاره‌ای شفاف و متعادل,"A clean, balanced hand-brew",185000,TRUE
+چای و دمنوش,Tea & infusions,چای ارل‌گری,Earl Grey,چای سیاه با عطر برگاموت,Black tea scented with bergamot,125000,TRUE
+چای و دمنوش,Tea & infusions,چای ایرانی,Persian tea,"چای خوش‌رنگ، همراه نبات","Brewed black tea, served with rock candy",90000,TRUE
+چای و دمنوش,Tea & infusions,دمنوش بابونه,Chamomile infusion,بابونه و کمی عسل طبیعی,Chamomile with a little local honey,135000,TRUE
+چای و دمنوش,Tea & infusions,دمنوش به‌لیمو و بهارنارنج,Lemon verbena & orange blossom,ترکیبی گیاهی با عطری لطیف,"A fragrant, gently floral herbal blend",140000,TRUE
+نوشیدنی‌های خنک,Cold drinks,آیس‌لاته,Iced latte,اسپرسو و شیر سرد روی یخ,Espresso and cold milk over ice,175000,TRUE
+نوشیدنی‌های خنک,Cold drinks,آیس‌آمریکانو,Iced Americano,اسپرسوی خنک با آب و یخ,"Chilled espresso, water and ice",135000,TRUE
+نوشیدنی‌های خنک,Cold drinks,ماچا لاته,Matcha latte,ماچای ژاپنی با شیر سرد,Japanese matcha whisked with cold milk,210000,TRUE
+نوشیدنی‌های خنک,Cold drinks,لیموناد خانگی,House lemonade,"لیموترش تازه، نعنا و آب گازدار","Fresh lime, mint and sparkling water",145000,TRUE
+صبحانه و میان‌وعده,Breakfast & light bites,تست آووکادو,Avocado toast,"نان خمیرترش، آووکادو، تخم‌مرغ و سبزی تازه","Sourdough, avocado, egg and fresh herbs",285000,TRUE
+صبحانه و میان‌وعده,Breakfast & light bites,گرانولا و ماست,Granola & yoghurt,"گرانولای خانگی، ماست یونانی و میوه فصل","House granola, Greek yoghurt and seasonal fruit",235000,TRUE
+صبحانه و میان‌وعده,Breakfast & light bites,ساندویچ پنیر و سبزی,Herb & cheese sandwich,پنیر دست‌ساز و سبزی تازه در نان گرم,Artisan cheese and herbs in warm bread,225000,TRUE
+صبحانه و میان‌وعده,Breakfast & light bites,املت گوجه,Tomato omelette,"تخم‌مرغ، گوجه تازه و نان سنگک","Eggs, fresh tomato and sangak bread",245000,TRUE
+کیک و شیرینی,Cake & sweets,کیک هویج و گردو,Carrot & walnut cake,با دارچین و روکش پنیر خامه‌ای,Cinnamon sponge with cream-cheese frosting,185000,TRUE
+کیک و شیرینی,Cake & sweets,براونی شکلاتی,Chocolate brownie,شکلات تلخ و گردو؛ کمی گرم سرو می‌شود,"Dark chocolate and walnuts, served warm",175000,TRUE
+کیک و شیرینی,Cake & sweets,چیزکیک وانیلی,Vanilla cheesecake,چیزکیک لطیف با سس میوه فصل,Creamy vanilla cheesecake with seasonal fruit,210000,TRUE
+کیک و شیرینی,Cake & sweets,کروسان کره‌ای,Butter croissant,"لایه‌لایه، تازه و طلایی","Golden, flaky and baked this morning",145000,TRUE
